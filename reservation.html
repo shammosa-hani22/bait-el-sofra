@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bait El Sofra | Reservation</title>
+  <meta name="description" content="Book a table at Bait El Sofra.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Bait El Sofra</a>
+      <button id="menu-btn">Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reservation.html" class="active">Reservation</a></li>
+        <li><a href="location.html">Location</a></li>
+      </ul>
+      <button id="theme-btn">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Reserve a Table</h1>
+      <form id="booking-form" novalidate>
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+        <small class="error" id="name-error"></small>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <small class="error" id="email-error"></small>
+
+        <label for="date">Date</label>
+        <input type="date" id="date" required>
+        <small class="error" id="date-error"></small>
+
+        <label for="guests">Guests</label>
+        <input type="number" id="guests" min="1" max="12" required>
+        <small class="error" id="guests-error"></small>
+
+        <button type="submit">Book now</button>
+        <p id="success"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Bait El Sofra. Open daily from 12 PM to 11 PM.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
