@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bait El Sofra | Menu</title>
+  <meta name="description" content="Our main dishes, grills and desserts.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Bait El Sofra</a>
+      <button id="menu-btn">Menu</button>
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reservation.html">Reservation</a></li>
+        <li><a href="location.html">Location</a></li>
+      </ul>
+      <button id="theme-btn">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h1>Our Menu</h1>
+      <button class="filter" data-filter="all">All</button>
+      <button class="filter" data-filter="main">Main</button>
+      <button class="filter" data-filter="grill">Grills</button>
+      <button class="filter" data-filter="dessert">Desserts</button>
+      <div class="grid">
+        <article data-category="main">
+          <h3>Koshari</h3>
+          <p>Rice, lentils and pasta. 70 EGP</p>
+        </article>
+        <article data-category="main">
+          <h3>Molokhia</h3>
+          <p>Served with chicken and rice. 160 EGP</p>
+        </article>
+        <article data-category="grill">
+          <h3>Grilled Kofta</h3>
+          <p>With tahini and bread. 180 EGP</p>
+        </article>
+        <article data-category="dessert">
+          <h3>Om Ali</h3>
+          <p>Warm dessert with nuts. 65 EGP</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Bait El Sofra. Open daily from 12 PM to 11 PM.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
