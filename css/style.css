@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap");
+
+/* الألوان */
+:root { --main: #8c2f1b; --accent: #e9a23b; --bg: #fff9f0; --card: #fff; --text: #2b211c; }
+body.dark { --bg: #1d1714; --card: #2a221e; --text: #f4ebe1; }
+
+/* الأساسيات */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Lato", sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+h1, h2, h3 { font-family: "Playfair Display", serif; margin-bottom: 12px; }
+img { max-width: 100%; height: auto; display: block; }
+main { min-height: 70vh; }
+section { max-width: 1100px; margin: 0 auto; padding: 32px 16px; }
+
+/* الـ navbar */
+.header { background: var(--main); }
+.nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; }
+.nav a { color: #fff; text-decoration: none; }
+.logo { font-size: 1.4rem; font-weight: 700; }
+.nav-links { display: none; width: 100%; order: 3; list-style: none; }
+.nav-links.open { display: block; }
+.nav-links a { display: block; padding: 6px 0; }
+.nav-links a.active { color: var(--accent); text-decoration: underline; }
+#menu-btn, #theme-btn { background: none; color: #fff; border: 1px solid #fff; border-radius: 6px; padding: 6px 10px; }
+
+/* أول الصفحة */
+.hero { text-align: center; }
+.hero a { display: inline-block; margin-top: 16px; background: var(--accent); color: #2b211c; padding: 10px 22px; border-radius: 6px; text-decoration: none; }
+
+/* الكروت */
+.grid { display: grid; gap: 20px; }
+article { background: var(--card); border-radius: 10px; padding: 16px; box-shadow: 0 2px 10px rgba(0,0,0,.1); }
+
+/* الفلترة والفورم */
+.hidden { display: none; }
+label { display: block; font-weight: 700; }
+input { width: 100%; padding: 10px; font: inherit; }
+input.invalid { border: 2px solid #d32f2f; }
+.error { display: block; color: #d32f2f; min-height: 1.4em; }
+
+.footer { background: var(--main); color: #fff; text-align: center; padding: 20px 16px; }
+
+/* تابلت */
+@media (min-width: 768px) {
+  #menu-btn { display: none; }
+  .nav-links { display: flex; width: auto; order: 0; gap: 18px; }
+  .grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* كمبيوتر */
+@media (min-width: 1024px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
+}
